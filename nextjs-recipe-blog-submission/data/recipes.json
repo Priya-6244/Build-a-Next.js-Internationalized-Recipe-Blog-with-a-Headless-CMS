@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "classic-paella",
+    "title": {
+      "en": "Classic Paella",
+      "es": "Paella Cl\u00e1sica",
+      "fr": "Paella Classique"
+    },
+    "ingredients": "Rice, Seafood, Saffron",
+    "instructions": "Cook rice and mix seafood.",
+    "image": "/paella.jpg",
+    "featured": true,
+    "category": "Spanish"
+  }
+]
